@@ -111,8 +111,8 @@ function init() {
         const data = new FormData(form);
         const subject = encodeURIComponent('Portfolio enquiry from ' + data.get('name'));
         const body = encodeURIComponent('Reply to: ' + data.get('email') + '\n\n' + data.get('message'));
-        const email = document.querySelector('.contact-info a[href^="mailto:"]')?.getAttribute('href');
-        if (email) window.location.href = email + '?subject=' + subject + '&body=' + body;
+        const email = 'mailto:tabishansari1975@gmail.com';
+        window.location.href = email + '?subject=' + subject + '&body=' + body;
     });
 }
 
