@@ -1925,3 +1925,29 @@ nav a:hover::after {
  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
  .reveal-on-scroll.will-reveal { opacity: 1; transform: none; }
 }
+
+
+/* Dimensional icon treatment: local CSS, no external assets or WebGL. */
+.tech-card { perspective: 700px; border-radius: 14px; }
+.tech-icon, .card-icon-badge, .contact-icon-box {
+    position: relative; isolation: isolate;
+    display: inline-grid; place-items: center;
+    transform: perspective(450px) rotateX(12deg) rotateY(-12deg);
+    transform-style: preserve-3d;
+    background: linear-gradient(145deg, rgba(255,255,255,.19), rgba(0,240,255,.08) 48%, rgba(10,15,35,.9));
+    border: 1px solid rgba(125,230,255,.32);
+    box-shadow: 2px 3px 0 #18374a, 4px 6px 0 #102434, 7px 12px 20px rgba(0,0,0,.45), inset 0 1px 1px rgba(255,255,255,.3);
+    text-shadow: 0 3px 3px rgba(0,0,0,.45);
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+.tech-icon { width: 58px; height: 58px; border-radius: 16px; margin: 0 0 8px; font-size: 1.85rem; }
+.card-icon-badge, .contact-icon-box { flex-shrink: 0; border-radius: 12px; }
+.contact-icon-box { background: linear-gradient(145deg, rgba(255,255,255,.2), rgba(255,46,147,.15), #25152e); border-color: rgba(255,100,180,.4); }
+.tech-card:hover .tech-icon, .service-card:hover .card-icon-badge, .contact-info-item:hover .contact-icon-box {
+    transform: perspective(450px) translateY(-5px) rotateX(-8deg) rotateY(15deg) scale(1.08);
+    box-shadow: 2px 4px 0 #18374a, 5px 8px 0 #102434, 8px 16px 24px rgba(0,0,0,.5), 0 0 20px rgba(0,240,255,.25);
+}
+@media (prefers-reduced-motion: reduce) {
+    .tech-icon, .card-icon-badge, .contact-icon-box { transition: none; transform: none; }
+    .tech-card:hover .tech-icon, .service-card:hover .card-icon-badge, .contact-info-item:hover .contact-icon-box { transform: none; }
+}
