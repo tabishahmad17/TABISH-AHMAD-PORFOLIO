@@ -1767,14 +1767,14 @@ nav a:hover::after {
 /* ==========================================================================
    SCROLL REVEAL ANIMATIONS
    ========================================================================== */
-.reveal-on-scroll {
+.reveal-on-scroll.will-reveal {
     opacity: 0;
     transform: translateY(35px);
     transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
     will-change: opacity, transform;
 }
 
-.reveal-on-scroll.is-visible {
+.reveal-on-scroll.will-reveal.is-visible {
     opacity: 1;
     transform: translateY(0);
 }
@@ -1910,4 +1910,18 @@ nav a:hover::after {
     .tech-grid {
         grid-template-columns: repeat(2, 1fr);
     }
+}
+
+/* Accessibility and mobile navigation */
+:focus-visible { outline: 2px solid var(--neon-cyan, #00ffff); outline-offset: 4px; }
+.reveal-on-scroll.will-reveal:focus-within { opacity: 1; transform: none; }
+@media (max-width: 768px) {
+ .navbar { flex-wrap: wrap; gap: 8px; }
+ .navbar nav { display: flex; order: 3; width: 100%; min-width: 0; overflow-x: auto; gap: 12px; padding: 6px 2px; }
+ .navbar nav a { flex-shrink: 0; }
+ section[id] { scroll-margin-top: 130px; }
+}
+@media (prefers-reduced-motion: reduce) {
+ *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+ .reveal-on-scroll.will-reveal { opacity: 1; transform: none; }
 }
