@@ -2082,3 +2082,18 @@ section[id]:not(.hero)::before{content:none;}
 @media(max-width:1000px){.hero-content-wrapper{grid-template-columns:1fr;align-items:start}.hero-gradient{background:linear-gradient(90deg,#101012db,#10101266),linear-gradient(0deg,#101012b0,transparent)}.hero-left h1{font-size:clamp(3rem,9vw,6rem)}}
 @media(max-width:600px){.hero,section[id]:not(.hero){padding-inline:20px}.hero-left h1{font-size:clamp(2.8rem,10vw,4.5rem)}.project-content{padding:20px}.projects-grid,.services-cards,.education-grid{gap:16px}.navbar-wrapper{padding-inline:10px}.navbar{padding:10px}.hero-stats-bar{gap:12px}}
 @media(prefers-reduced-motion:reduce){.project-card:hover,.service-card:hover,.tech-card:hover,.tech-card:hover .tech-icon{transform:none}}
+
+/* Cinematic photographic case-study covers */
+.editorial-banner{position:relative;display:block;padding:0;aspect-ratio:16/10;overflow:hidden;background:linear-gradient(135deg,#312520,#19191d);}
+.cinematic-project-photo{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;filter:brightness(.83) saturate(.9);transition:transform .65s cubic-bezier(.2,.7,.2,1),filter .4s;}
+.editorial-banner::after{display:block;content:"";position:absolute;inset:0;background:linear-gradient(180deg,#10101270,transparent 40%,#10101265);pointer-events:none;}
+.project-card:hover .cinematic-project-photo{transform:scale(1.055);filter:brightness(1) saturate(1);}
+.editorial-banner .project-category-tag{top:16px;left:16px;background:#101012c9;color:#fff;border:1px solid #ffffff45;backdrop-filter:blur(12px);}
+.project-card{border-radius:22px;overflow:hidden;}
+.project-content{display:flex;flex-direction:column;flex:1;gap:12px;}
+.project-card-footer{margin-top:auto;padding-top:12px;}
+.tech-icon img{filter:drop-shadow(0 2px 4px #0003);}
+.tech-icon{background:#f5f2ee;border-color:#ffffff40;box-shadow:0 4px 0 #77747a,0 9px 18px #0005;}
+.tech-icon .logo-fallback{color:#27232a;}
+.tech-card:hover .tech-icon{background:#fff;}
+@media(prefers-reduced-motion:reduce){.project-card:hover .cinematic-project-photo{transform:none}}
