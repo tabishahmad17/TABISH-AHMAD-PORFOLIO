@@ -30,7 +30,7 @@ This portfolio is a lightweight, high-performance static website built with:
 ```
 
 ## 👨‍💻 About Me
-I am a Computer Science graduate with a strong foundation in **Data Structures & Algorithms (DSA)**, **Object-Oriented Programming (OOPs)**, and **Data Analytics**. I previously worked as an **AI Developer Intern at WebRumi** (June 2025 – August 2025), building working AI/ML models, data preprocessing pipelines, and evaluation routines. I specialize in building end-to-end data ingestion pipelines, analyzing complex datasets using SQL/Pandas, and building interactive dashboards.
+I am a Computer Science graduate with a strong foundation in **Data Structures & Algorithms (DSA)**, **Object-Oriented Programming (OOPs)**, and **Data Analytics**. I previously worked as an **AI Developer Intern at WebRumi** (June 2025 – August 2025), building an interactive chatbot for the team. My projects focus on preparing and analyzing data using Python and SQL, and building interactive dashboards.
 
 Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/tabishmads/) or check out my other repositories!
 
