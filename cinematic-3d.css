@@ -202,3 +202,9 @@ section[id]:not(.hero)::after{content:"";position:absolute;inset:1px 0 auto;heig
 @media(max-width:1100px){.hero-tech-constellation{max-width:390px;}.tech-constellation-scene{--tile:80px;--cube:68px;}}
 @media(max-width:680px){.hero-tech-constellation{max-width:320px;padding:4px 0 9px;}.tech-constellation-scene{min-height:280px;--tile:66px;--cube:52px;}.constellation-core{width:100px;height:114px;gap:20px;}.constellation-logo{width:29px;height:29px;}.constellation-logo img{width:27px;height:27px;}.constellation-chip{border-radius:13px;gap:5px;}.constellation-name{font-size:.58rem;}.constellation-core-label{font-size:.61rem;}}
 @media(prefers-reduced-motion:reduce){.constellation-chip,.constellation-orbit,.data-cube{animation:none!important;}.data-cube{transform:rotateX(-24deg) rotateY(-30deg);}.constellation-chip{transform:rotateX(5deg) rotateY(-5deg);}}
+
+/* Local chart mark for the Power BI node; no unavailable remote logo. */
+.constellation-logo>.constellation-chart-icon{display:flex;align-items:flex-end;justify-content:center;gap:3px;width:32px;height:32px;filter:drop-shadow(0 0 7px #f2c81138);}
+.constellation-chart-icon i{width:8px;border-radius:3px 3px 1px 1px;background:linear-gradient(180deg,#fff194,#f2c811 55%,#bd8800);}
+.constellation-chart-icon i:nth-child(1){height:48%;}.constellation-chart-icon i:nth-child(2){height:72%;}.constellation-chart-icon i:nth-child(3){height:100%;}
+@media(max-width:680px){.constellation-logo>.constellation-chart-icon{width:25px;height:25px;gap:2px;}.constellation-chart-icon i{width:6px;}}
