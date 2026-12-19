@@ -1,6 +1,6 @@
-# Tabish Ahmad - Data Analyst & Python Developer Portfolio
+# Tabish Ahmad — Computer Science Engineer | Python, SQL, Data & AI
 
-Welcome to the source code for my professional portfolio website! This portfolio showcases my expertise in Data Analysis, SQL, Data Visualization, and Python Backend Development.
+Welcome to the source code for my professional portfolio website! This portfolio showcases my projects in Python development, relational databases, data analysis, business intelligence and AI.
 
 ## 🚀 Live Demo
 (https://tabish-ahmad-porfolio.vercel.app/)
@@ -21,7 +21,7 @@ This portfolio is a lightweight, high-performance static website built with:
 ## 📁 Project Structure
 ```
 ├── images/                  # Custom 3D images and certificate previews
-├── resumes/                 # Data Analyst resume, Python Dev resume & WebRumi Internship Certificate
+├── resumes/                 # Current CSE resume, previous Data Analyst resume & Web Rumi Internship Certificate
 ├── video_frames_30fps_small/# 240 sequential image frames used for the scroll animation
 ├── index.html               # Main website structure and content
 ├── style.css                # Styling, themes, and layout rules
@@ -30,7 +30,17 @@ This portfolio is a lightweight, high-performance static website built with:
 ```
 
 ## 👨‍💻 About Me
-I am a Computer Science graduate with a strong foundation in **Data Structures & Algorithms (DSA)**, **Object-Oriented Programming (OOPs)**, and **Data Analytics**. I previously worked as an **AI Developer Intern at WebRumi** (June 2025 – August 2025), building an interactive chatbot for the team. My projects focus on preparing and analyzing data using Python and SQL, and building interactive dashboards.
+I am a B.E. Computer Science and Engineering graduate (2022–2026) from the Institute of Engineering and Technology, Dr Bhimrao Ambedkar University, Agra. My foundation includes Python, SQL, DSA, OOP, relational databases, data quality validation and BI dashboards. I completed an AI Developer internship with Web Rumi from June to August 2025.
+
+## Featured Projects
+
+- [TrustLens](https://github.com/tabishahmad17/TrustLens): E-commerce analytics and data quality platform using Python, PostgreSQL, Power BI and Streamlit. [Live demo](https://trustlens-u7stusobuiarm6jzslqsyu.streamlit.app/).
+- [FinTrack](https://github.com/tabishahmad17/FinTrack): Expense and budget management using Python, FastAPI, MySQL/TiDB Cloud and Streamlit. [Live demo](https://fintrack-tabish.streamlit.app/).
+- [Pizza Sales Analytics System](https://github.com/tabishahmad17/Pizza-Sales-Analytics-System): Python and SQL sales analysis with a Power BI-style dashboard.
+
+## Resume
+
+[View the current CSE resume](resumes/Tabish_Ahmad_CSE_Resume.main.pdf).
 
 Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/tabishmads/) or check out my other repositories!
 
