@@ -128,3 +128,10 @@ section[id]:not(.hero)::after{content:"";position:absolute;inset:1px 0 auto;heig
 .hud-terminal-card.cinema-tilt{transform:perspective(1300px) rotateY(calc(-9deg + var(--tilt-x,0deg))) rotateX(calc(4deg + var(--tilt-y,0deg))) translateZ(25px)}
 @media(max-width:680px){.cinema-tilt:hover,.hud-terminal-card.cinema-tilt{transform:none}}
 @media(prefers-reduced-motion:reduce){.cinema-tilt{will-change:auto}.cinema-tilt:hover,.hud-terminal-card.cinema-tilt{transform:none}}
+
+/* Keep the first viewport clear for the scroll-driven 3D background. */
+.about-terminal{position:relative;perspective:1300px;width:100%;max-width:560px;min-width:0;margin-top:clamp(48px,5vw,72px);display:flex;justify-content:flex-start}
+.about-terminal .portal-halo-wrapper{min-width:0}
+.about-terminal .hud-card-header{flex-wrap:wrap;gap:8px}
+@media(max-width:1100px){.about-terminal{max-width:520px}}
+@media(max-width:680px){.about-terminal{margin-top:42px;max-width:100%;justify-content:center}.about-terminal .portal-halo-wrapper{width:100%}.about-terminal .hud-badge{font-size:.6rem;letter-spacing:.05em}}
